@@ -1,0 +1,541 @@
+/* ========================================================================
+   BUILT FOR MOMENTUM — EXACT, ISOLATED LAYOUT FIX
+   This file affects ONLY #momentum-section.
+   Load it after style.css and responsive.css.
+   ======================================================================== */
+
+#momentum-section,
+#momentum-section *,
+#momentum-section *::before,
+#momentum-section *::after {
+  box-sizing: border-box;
+}
+
+#momentum-section {
+  width: 100%;
+  margin: 0;
+  padding: clamp(88px, 7.4vw, 118px) 0 clamp(72px, 6vw, 96px);
+  overflow: clip;
+  background: #e2fff8;
+}
+
+#momentum-section .momentum-container {
+  width: min(calc(100% - 48px), 1320px);
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+/* Heading block */
+#momentum-section .momentum-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1040px;
+  margin: 0 auto 72px;
+  padding: 0;
+  text-align: center;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+#momentum-section .momentum-eyebrow {
+  margin: 0 0 32px;
+  color: #00b16a;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+#momentum-section .momentum-title {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  color: #002c22;
+  font-size: clamp(58px, 4.55vw, 72px);
+  font-weight: 700;
+  line-height: 1.04;
+  letter-spacing: -0.048em;
+  text-align: center;
+}
+
+#momentum-section .momentum-title>span {
+  display: block;
+  overflow: visible;
+  white-space: normal;
+}
+
+#momentum-section .momentum-title strong {
+  color: #2dbe7e;
+  font: inherit;
+}
+
+#momentum-section .momentum-description {
+  width: 100%;
+  max-width: 960px;
+  margin: 30px auto 0;
+  padding: 0;
+  color: #173e35;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* Exact two-column bento geometry */
+#momentum-section .momentum-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.38fr) minmax(0, 1fr);
+  grid-template-rows: auto;
+  align-items: stretch;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  gap: 18px;
+}
+
+#momentum-section .momentum-card,
+#momentum-section .shared-inbox-card,
+#momentum-section .analytics-card,
+#momentum-section .followup-card {
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  border-radius: 24px;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+/* Left card stretches to exactly the right-column height */
+#momentum-section .shared-inbox-card {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 28px;
+  overflow: hidden;
+  background: #064a38;
+  border: 1px solid rgba(0, 177, 106, 0.2);
+}
+
+#momentum-section .shared-inbox-card>.bento-card-header {
+  flex: 0 0 auto;
+  margin-bottom: 26px;
+}
+
+#momentum-section .shared-inbox-card .dark-inbox-mockup {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(104, 211, 168, 0.15);
+  border-radius: 18px;
+  background: rgba(0, 44, 34, 0.42);
+}
+
+#momentum-section .shared-inbox-card .inbox-rows {
+  flex: 0 0 auto;
+}
+
+#momentum-section .shared-inbox-card .team-activity-section {
+  flex: 0 0 auto;
+  margin-top: 18px;
+  padding-top: 18px;
+}
+
+/* Right cards determine the total natural height */
+#momentum-section .bento-right-column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  align-content: start;
+  align-self: start;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  gap: 18px;
+}
+
+#momentum-section .analytics-card,
+#momentum-section .followup-card {
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  padding: 28px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid rgba(0, 117, 81, 0.62);
+}
+
+#momentum-section .analytics-card .bento-card-header,
+#momentum-section .followup-card .bento-card-header {
+  align-items: flex-start;
+}
+
+#momentum-section .analytics-copy,
+#momentum-section .followup-copy {
+  min-width: 0;
+  max-width: 72%;
+}
+
+#momentum-section .analytics-filter {
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+#momentum-section .analytics-summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 28px 0 14px;
+}
+
+#momentum-section .analytics-chart {
+  width: 100%;
+  margin: 0;
+  overflow: visible;
+}
+
+#momentum-section .conversions-chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Keep the line visible even if the old chart animation fails */
+#momentum-section #chart-area-path {
+  opacity: 1;
+  visibility: visible;
+}
+
+#momentum-section #chart-trend-line {
+  fill: none;
+  stroke: #10b981;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: none;
+  stroke-dashoffset: 0;
+  opacity: 1;
+  visibility: visible;
+}
+
+#momentum-section .chart-point {
+  opacity: 1;
+  visibility: visible;
+}
+
+#momentum-section .analytics-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  margin-top: 18px;
+  gap: 10px;
+}
+
+#momentum-section .analytics-metrics .metric-card {
+  min-width: 0;
+  min-height: 96px;
+  padding: 16px;
+  border-radius: 14px;
+}
+
+#momentum-section .followup-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 18px;
+}
+
+#momentum-section .automation-control {
+  justify-self: end;
+  white-space: nowrap;
+}
+
+#momentum-section .workflow-list {
+  position: relative;
+  display: grid;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+#momentum-section .workflow-step {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+  gap: 12px;
+}
+
+#momentum-section .workflow-step .step-card {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  align-items: center;
+  min-width: 0;
+  padding: 12px 14px;
+  gap: 12px;
+}
+
+#momentum-section .workflow-step .step-content {
+  min-width: 0;
+}
+
+#momentum-section .workflow-step .step-sub {
+  overflow-wrap: anywhere;
+}
+
+#momentum-section .momentum-auto-footer {
+  margin-top: 24px;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+  #momentum-section {
+    padding: 88px 0 72px;
+  }
+
+  #momentum-section .momentum-container {
+    width: min(calc(100% - 40px), 920px);
+  }
+
+  #momentum-section .momentum-intro {
+    margin-bottom: 54px;
+  }
+
+  #momentum-section .momentum-title {
+    font-size: clamp(48px, 6.4vw, 62px);
+  }
+
+  #momentum-section .momentum-description {
+    max-width: 820px;
+    font-size: 18px;
+  }
+
+  #momentum-section .momentum-grid {
+    grid-template-columns: minmax(0, 1.12fr) minmax(360px, 0.88fr);
+    gap: 16px;
+  }
+
+  #momentum-section .shared-inbox-card,
+  #momentum-section .analytics-card,
+  #momentum-section .followup-card {
+    padding: 22px;
+  }
+}
+
+/* Mobile: clean vertical sequence; no horizontal dashboard overflow */
+@media (max-width: 767px) {
+  #momentum-section {
+    padding: 68px 0 56px;
+    overflow: hidden;
+  }
+
+  #momentum-section .momentum-container {
+    width: min(calc(100% - 28px), 560px);
+  }
+
+  #momentum-section .momentum-intro {
+    align-items: flex-start;
+    margin-bottom: 40px;
+    text-align: left;
+  }
+
+  #momentum-section .momentum-eyebrow {
+    margin: 0 0 18px;
+    font-size: 13px;
+    text-align: left;
+  }
+
+  #momentum-section .momentum-title {
+    max-width: 100%;
+    font-size: clamp(38px, 11.25vw, 52px);
+    line-height: 1.02;
+    text-align: left;
+  }
+
+  #momentum-section .momentum-description {
+    max-width: 100%;
+    margin-top: 22px;
+    font-size: 16px;
+    line-height: 1.55;
+    text-align: left;
+  }
+
+  #momentum-section .momentum-grid {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 16px;
+  }
+
+  #momentum-section .shared-inbox-card,
+  #momentum-section .bento-right-column,
+  #momentum-section .analytics-card,
+  #momentum-section .followup-card {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    min-height: 0;
+  }
+
+  #momentum-section .shared-inbox-card {
+    order: 1;
+    padding: 18px;
+  }
+
+  #momentum-section .bento-right-column {
+    order: 2;
+    display: contents;
+  }
+
+  #momentum-section .analytics-card {
+    order: 2;
+  }
+
+  #momentum-section .followup-card {
+    order: 3;
+  }
+
+  #momentum-section .shared-inbox-card .bento-card-header {
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  #momentum-section .shared-inbox-card .online-team {
+    margin-left: 0;
+  }
+
+  #momentum-section .shared-inbox-card .dark-inbox-mockup {
+    min-height: 0;
+    padding: 12px;
+  }
+
+  #momentum-section .dark-inbox-topbar {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+  }
+
+  #momentum-section .dark-inbox-topbar .inbox-brand {
+    grid-column: 1 / -1;
+  }
+
+  #momentum-section .inbox-search {
+    min-width: 0;
+  }
+
+  #momentum-section .inbox-search input {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #momentum-section .inbox-row {
+    min-width: 0;
+  }
+
+  #momentum-section .row-snippet,
+  #momentum-section .row-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  #momentum-section .analytics-card,
+  #momentum-section .followup-card {
+    padding: 20px;
+  }
+
+  #momentum-section .analytics-copy,
+  #momentum-section .followup-copy {
+    max-width: 100%;
+  }
+
+  #momentum-section .analytics-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  #momentum-section .analytics-metrics .metric-card {
+    min-height: 84px;
+    padding: 12px 10px;
+  }
+
+  #momentum-section .followup-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  #momentum-section .workflow-step {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  #momentum-section .workflow-step .step-card {
+    grid-template-columns: 40px minmax(0, 1fr);
+    padding: 11px;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 479px) {
+  #momentum-section .momentum-container {
+    width: calc(100% - 24px);
+  }
+
+  #momentum-section .momentum-title {
+    font-size: clamp(36px, 11vw, 46px);
+  }
+
+  #momentum-section .shared-inbox-card,
+  #momentum-section .analytics-card,
+  #momentum-section .followup-card {
+    border-radius: 20px;
+  }
+
+  #momentum-section .analytics-header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+  }
+
+  #momentum-section .analytics-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #momentum-section .analytics-metrics .box-label {
+    font-size: 11px;
+  }
+
+  #momentum-section .analytics-metrics .box-value {
+    font-size: 24px;
+  }
+
+  #momentum-section .followup-header {
+    grid-template-columns: 1fr;
+  }
+
+  #momentum-section .automation-control {
+    justify-self: start;
+  }
+}

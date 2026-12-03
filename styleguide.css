@@ -1,0 +1,548 @@
+:root {
+  --primary-color: rgba(0, 177, 106, 1);
+  --primary-hover: rgba(0, 153, 92, 1);
+  --primary-dark: rgba(0, 122, 73, 1);
+  --secondary-for-bg: rgba(226, 255, 248, 1);
+  --dark-bg: rgba(6, 19, 13, 1);
+  --text-color-heading: rgba(8, 35, 25, 1);
+  --heading-HERO-font-family: "Manrope", Helvetica;
+  --heading-HERO-font-weight: 700;
+  --heading-HERO-font-size: 72px;
+  --heading-HERO-letter-spacing: -2.16px;
+  --heading-HERO-line-height: normal;
+  --heading-HERO-font-style: normal;
+  --heading-h1-font-family: "Manrope", Helvetica;
+  --heading-h1-font-weight: 400;
+  --heading-h1-font-size: 64px;
+  --heading-h1-letter-spacing: -1.6px;
+  --heading-h1-line-height: normal;
+  --heading-h1-font-style: normal;
+  --heading-h2-font-family: "Manrope", Helvetica;
+  --heading-h2-font-weight: 700;
+  --heading-h2-font-size: 52px;
+  --heading-h2-letter-spacing: -1.04px;
+  --heading-h2-line-height: normal;
+  --heading-h2-font-style: normal;
+  --heading-h3-font-family: "Manrope", Helvetica;
+  --heading-h3-font-weight: 600;
+  --heading-h3-font-size: 36px;
+  --heading-h3-letter-spacing: -0.54px;
+  --heading-h3-line-height: normal;
+  --heading-h3-font-style: normal;
+  --heading-h4-font-family: "Manrope", Helvetica;
+  --heading-h4-font-weight: 600;
+  --heading-h4-font-size: 24px;
+  --heading-h4-letter-spacing: -0.24px;
+  --heading-h4-line-height: normal;
+  --heading-h4-font-style: normal;
+  --heading-h5-font-family: "Manrope", Helvetica;
+  --heading-h5-font-weight: 600;
+  --heading-h5-font-size: 20px;
+  --heading-h5-letter-spacing: -0.1px;
+  --heading-h5-line-height: normal;
+  --heading-h5-font-style: normal;
+  --body-large-font-family: "Poppins", Helvetica;
+  --body-large-font-weight: 400;
+  --body-large-font-size: 30px;
+  --body-large-letter-spacing: 0px;
+  --body-large-line-height: normal;
+  --body-large-font-style: normal;
+  --body-medium-font-family: "Poppins", Helvetica;
+  --body-medium-font-weight: 400;
+  --body-medium-font-size: 16px;
+  --body-medium-letter-spacing: 0px;
+  --body-medium-line-height: normal;
+  --body-medium-font-style: normal;
+  --body-small-font-family: "Poppins", Helvetica;
+  --body-small-font-weight: 400;
+  --body-small-font-size: 12px;
+  --body-small-letter-spacing: 0px;
+  --body-small-line-height: normal;
+  --body-small-font-style: normal;
+  --UI-UI-button-font-family: "Manrope", Helvetica;
+  --UI-UI-button-font-weight: 600;
+  --UI-UI-button-font-size: 15px;
+  --UI-UI-button-letter-spacing: 0px;
+  --UI-UI-button-line-height: normal;
+  --UI-UI-button-font-style: normal;
+  --UI-UI-nav-font-family: "Manrope", Helvetica;
+  --UI-UI-nav-font-weight: 500;
+  --UI-UI-nav-font-size: 14px;
+  --UI-UI-nav-letter-spacing: 0px;
+  --UI-UI-nav-line-height: normal;
+  --UI-UI-nav-font-style: normal;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-family:
+    "Segoe UI Emoji", Helvetica;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-size: 24px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-line-height: 36px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-style: normal;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-family:
+    "Segoe UI Symbol", Helvetica;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-size: 24px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-line-height: 36px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-style: normal;
+  --world-trio-42914575-figma-site-arial-regular-font-family:
+    "Arial", Helvetica;
+  --world-trio-42914575-figma-site-arial-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-arial-regular-font-size: 16px;
+  --world-trio-42914575-figma-site-arial-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-arial-regular-line-height: 24px;
+  --world-trio-42914575-figma-site-arial-regular-font-style: normal;
+  --world-trio-42914575-figma-site-cambria-math-regular-font-family:
+    "Cambria Math", Helvetica;
+  --world-trio-42914575-figma-site-cambria-math-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-cambria-math-regular-font-size: 16px;
+  --world-trio-42914575-figma-site-cambria-math-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-cambria-math-regular-line-height: 24px;
+  --world-trio-42914575-figma-site-cambria-math-regular-font-style: normal;
+  --world-trio-42914575-figma-site-inter-semi-bold-upper-font-family:
+    "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-semi-bold-upper-font-weight: 600;
+  --world-trio-42914575-figma-site-inter-semi-bold-upper-font-size: 12px;
+  --world-trio-42914575-figma-site-inter-semi-bold-upper-letter-spacing: 1.440000057220459px;
+  --world-trio-42914575-figma-site-inter-semi-bold-upper-line-height: 18px;
+  --world-trio-42914575-figma-site-inter-semi-bold-upper-font-style: normal;
+  --world-trio-42914575-figma-site-inter-regular-font-family:
+    "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-inter-regular-font-size: 12px;
+  --world-trio-42914575-figma-site-inter-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-inter-regular-line-height: 18px;
+  --world-trio-42914575-figma-site-inter-regular-font-style: normal;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-family:
+    "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-weight: 600;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-size: 12px;
+  --world-trio-42914575-figma-site-inter-semi-bold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-inter-semi-bold-line-height: 18px;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-style: normal;
+  --world-trio-42914575-figma-site-inter-bold-font-family: "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-bold-font-weight: 700;
+  --world-trio-42914575-figma-site-inter-bold-font-size: 12px;
+  --world-trio-42914575-figma-site-inter-bold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-inter-bold-line-height: 18px;
+  --world-trio-42914575-figma-site-inter-bold-font-style: normal;
+  --world-trio-42914575-figma-site-inter-medium-font-family: "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-medium-font-weight: 500;
+  --world-trio-42914575-figma-site-inter-medium-font-size: 15px;
+  --world-trio-42914575-figma-site-inter-medium-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-inter-medium-line-height: 22.5px;
+  --world-trio-42914575-figma-site-inter-medium-font-style: normal;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-family:
+    "Manrope", Helvetica;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-weight: 800;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-size: 57.599998474121094px;
+  --world-trio-42914575-figma-site-manrope-extrabold-letter-spacing: -1.7280000448226929px;
+  --world-trio-42914575-figma-site-manrope-extrabold-line-height: 62.209999084472656px;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-style: normal;
+  --world-trio-42914575-figma-site-manrope-semibold-font-family:
+    "Manrope", Helvetica;
+  --world-trio-42914575-figma-site-manrope-semibold-font-weight: 600;
+  --world-trio-42914575-figma-site-manrope-semibold-font-size: 16px;
+  --world-trio-42914575-figma-site-manrope-semibold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-manrope-semibold-line-height: 24px;
+  --world-trio-42914575-figma-site-manrope-semibold-font-style: normal;
+  --world-trio-42914575-figma-site-manrope-bold-font-family:
+    "Manrope", Helvetica;
+  --world-trio-42914575-figma-site-manrope-bold-font-weight: 700;
+  --world-trio-42914575-figma-site-manrope-bold-font-size: 11px;
+  --world-trio-42914575-figma-site-manrope-bold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-manrope-bold-line-height: 16.5px;
+  --world-trio-42914575-figma-site-manrope-bold-font-style: normal;
+  --world-trio-42914575-figma-site-manrope-bold-upper-font-family:
+    "Manrope", Helvetica;
+  --world-trio-42914575-figma-site-manrope-bold-upper-font-weight: 700;
+  --world-trio-42914575-figma-site-manrope-bold-upper-font-size: 11px;
+  --world-trio-42914575-figma-site-manrope-bold-upper-letter-spacing: 0.6600000262260437px;
+  --world-trio-42914575-figma-site-manrope-bold-upper-line-height: 16.5px;
+  --world-trio-42914575-figma-site-manrope-bold-upper-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-bold-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-bold-font-weight: 700;
+  --bright-ethics-19926659-figma-site-inter-bold-font-size: 9px;
+  --bright-ethics-19926659-figma-site-inter-bold-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-inter-bold-line-height: 10.800000190734863px;
+  --bright-ethics-19926659-figma-site-inter-bold-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-regular-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-regular-font-weight: 400;
+  --bright-ethics-19926659-figma-site-inter-regular-font-size: 10.699999809265137px;
+  --bright-ethics-19926659-figma-site-inter-regular-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-inter-regular-line-height: 16px;
+  --bright-ethics-19926659-figma-site-inter-regular-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-weight: 400;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-size: 11px;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-letter-spacing: 0.8799999952316284px;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-line-height: 16.5px;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-weight: 600;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-size: 8.5px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-line-height: 12.75px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-upper-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-upper-font-weight: 600;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-upper-font-size: 13px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-upper-letter-spacing: 1.559999942779541px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-upper-line-height: 19.5px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-upper-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-medium-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-medium-font-weight: 500;
+  --bright-ethics-19926659-figma-site-inter-medium-font-size: 14px;
+  --bright-ethics-19926659-figma-site-inter-medium-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-inter-medium-line-height: 21px;
+  --bright-ethics-19926659-figma-site-inter-medium-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-bold-upper-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-bold-upper-font-weight: 700;
+  --bright-ethics-19926659-figma-site-inter-bold-upper-font-size: 10px;
+  --bright-ethics-19926659-figma-site-inter-bold-upper-letter-spacing: 0.6000000238418579px;
+  --bright-ethics-19926659-figma-site-inter-bold-upper-line-height: 15px;
+  --bright-ethics-19926659-figma-site-inter-bold-upper-font-style: normal;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-family:
+    "Manrope", Helvetica;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-weight: 700;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-size: 10.100000381469727px;
+  --bright-ethics-19926659-figma-site-manrope-bold-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-manrope-bold-line-height: 15.119999885559082px;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-style: normal;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-family:
+    "Manrope", Helvetica;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-weight: 800;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-size: 12px;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-line-height: 18px;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-style: normal;
+  --bright-ethics-19926659-figma-site-segoe-UI-symbol-regular-font-family:
+    "Segoe UI Symbol", Helvetica;
+  --bright-ethics-19926659-figma-site-segoe-UI-symbol-regular-font-weight: 400;
+  --bright-ethics-19926659-figma-site-segoe-UI-symbol-regular-font-size: 9px;
+  --bright-ethics-19926659-figma-site-segoe-UI-symbol-regular-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-segoe-UI-symbol-regular-line-height: 13.5px;
+  --bright-ethics-19926659-figma-site-segoe-UI-symbol-regular-font-style: normal;
+  --inter-curry-03021930-figma-site-inter-regular-font-family:
+    "Inter", Helvetica;
+  --inter-curry-03021930-figma-site-inter-regular-font-weight: 400;
+  --inter-curry-03021930-figma-site-inter-regular-font-size: 13px;
+  --inter-curry-03021930-figma-site-inter-regular-letter-spacing: 0px;
+  --inter-curry-03021930-figma-site-inter-regular-line-height: normal;
+  --inter-curry-03021930-figma-site-inter-regular-font-style: normal;
+  --inter-curry-03021930-figma-site-inter-semi-bold-font-family:
+    "Inter", Helvetica;
+  --inter-curry-03021930-figma-site-inter-semi-bold-font-weight: 600;
+  --inter-curry-03021930-figma-site-inter-semi-bold-font-size: 11px;
+  --inter-curry-03021930-figma-site-inter-semi-bold-letter-spacing: 0.10999999940395355px;
+  --inter-curry-03021930-figma-site-inter-semi-bold-line-height: 16.5px;
+  --inter-curry-03021930-figma-site-inter-semi-bold-font-style: normal;
+  --inter-curry-03021930-figma-site-inter-bold-font-family: "Inter", Helvetica;
+  --inter-curry-03021930-figma-site-inter-bold-font-weight: 700;
+  --inter-curry-03021930-figma-site-inter-bold-font-size: 12px;
+  --inter-curry-03021930-figma-site-inter-bold-letter-spacing: 1.6799999475479126px;
+  --inter-curry-03021930-figma-site-inter-bold-line-height: 18px;
+  --inter-curry-03021930-figma-site-inter-bold-font-style: normal;
+  --inter-curry-03021930-figma-site-inter-bold-upper-font-family:
+    "Inter", Helvetica;
+  --inter-curry-03021930-figma-site-inter-bold-upper-font-weight: 700;
+  --inter-curry-03021930-figma-site-inter-bold-upper-font-size: 11px;
+  --inter-curry-03021930-figma-site-inter-bold-upper-letter-spacing: 0.8799999952316284px;
+  --inter-curry-03021930-figma-site-inter-bold-upper-line-height: 16.5px;
+  --inter-curry-03021930-figma-site-inter-bold-upper-font-style: normal;
+  --inter-curry-03021930-figma-site-inter-medium-font-family:
+    "Inter", Helvetica;
+  --inter-curry-03021930-figma-site-inter-medium-font-weight: 500;
+  --inter-curry-03021930-figma-site-inter-medium-font-size: 11px;
+  --inter-curry-03021930-figma-site-inter-medium-letter-spacing: 0px;
+  --inter-curry-03021930-figma-site-inter-medium-line-height: 16.5px;
+  --inter-curry-03021930-figma-site-inter-medium-font-style: normal;
+  --inter-curry-03021930-figma-site-manrope-extrabold-font-family:
+    "Manrope", Helvetica;
+  --inter-curry-03021930-figma-site-manrope-extrabold-font-weight: 800;
+  --inter-curry-03021930-figma-site-manrope-extrabold-font-size: 36px;
+  --inter-curry-03021930-figma-site-manrope-extrabold-letter-spacing: -1px;
+  --inter-curry-03021930-figma-site-manrope-extrabold-line-height: 54px;
+  --inter-curry-03021930-figma-site-manrope-extrabold-font-style: normal;
+  --inter-curry-03021930-figma-site-manrope-bold-font-family:
+    "Manrope", Helvetica;
+  --inter-curry-03021930-figma-site-manrope-bold-font-weight: 700;
+  --inter-curry-03021930-figma-site-manrope-bold-font-size: 20px;
+  --inter-curry-03021930-figma-site-manrope-bold-letter-spacing: -0.20000000298023224px;
+  --inter-curry-03021930-figma-site-manrope-bold-line-height: 30px;
+  --inter-curry-03021930-figma-site-manrope-bold-font-style: normal;
+  --inter-curry-03021930-figma-site-segoe-UI-emoji-regular-font-family:
+    "Segoe UI Emoji", Helvetica;
+  --inter-curry-03021930-figma-site-segoe-UI-emoji-regular-font-weight: 400;
+  --inter-curry-03021930-figma-site-segoe-UI-emoji-regular-font-size: 12px;
+  --inter-curry-03021930-figma-site-segoe-UI-emoji-regular-letter-spacing: 0px;
+  --inter-curry-03021930-figma-site-segoe-UI-emoji-regular-line-height: 18px;
+  --inter-curry-03021930-figma-site-segoe-UI-emoji-regular-font-style: normal;
+  --inter-curry-03021930-figma-site-segoe-UI-symbol-regular-font-family:
+    "Segoe UI Symbol", Helvetica;
+  --inter-curry-03021930-figma-site-segoe-UI-symbol-regular-font-weight: 400;
+  --inter-curry-03021930-figma-site-segoe-UI-symbol-regular-font-size: 12px;
+  --inter-curry-03021930-figma-site-segoe-UI-symbol-regular-letter-spacing: 0px;
+  --inter-curry-03021930-figma-site-segoe-UI-symbol-regular-line-height: 18px;
+  --inter-curry-03021930-figma-site-segoe-UI-symbol-regular-font-style: normal;
+  --inter-curry-03021930-figma-site-cambria-math-regular-font-family:
+    "Cambria Math", Helvetica;
+  --inter-curry-03021930-figma-site-cambria-math-regular-font-weight: 400;
+  --inter-curry-03021930-figma-site-cambria-math-regular-font-size: 10px;
+  --inter-curry-03021930-figma-site-cambria-math-regular-letter-spacing: 0px;
+  --inter-curry-03021930-figma-site-cambria-math-regular-line-height: 15px;
+  --inter-curry-03021930-figma-site-cambria-math-regular-font-style: normal;
+}
+
+:root {
+  --primary-color: rgba(0, 177, 106, 1);
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-family:
+    "Segoe UI Emoji", Helvetica;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-size: 20px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-line-height: 30px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-style: normal;
+  --body-small-font-family: "Poppins", Helvetica;
+  --body-small-font-weight: 400;
+  --body-small-font-size: 12px;
+  --body-small-letter-spacing: 0px;
+  --body-small-line-height: normal;
+  --body-small-font-style: normal;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-family:
+    "Segoe UI Symbol", Helvetica;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-size: 20px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-line-height: 30px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-style: normal;
+  --world-trio-42914575-figma-site-color-spring-green-12: rgba(0, 61, 43, 1);
+  --world-trio-42914575-figma-site-color-grey-41: rgba(95, 113, 108, 1);
+  --world-trio-42914575-figma-site-item-spacing-3-3: 3.299999952316284px;
+  --world-trio-42914575-figma-site-font-size-16: 16px;
+  --world-trio-42914575-figma-site-color-white-solid: rgba(255, 255, 255, 1);
+  --world-trio-42914575-figma-site-color-spring-green-86: rgba(207,
+      233,
+      226,
+      1);
+  --world-trio-42914575-figma-site-corner-radius-20: 20px;
+  --world-trio-42914575-figma-site-item-spacing-79-66: 79.66000366210938px;
+  --world-trio-42914575-figma-site-width-1200: 1200px;
+}
+
+:root {
+  --primary-color: rgba(0, 177, 106, 1);
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-weight: 600;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-size: 12px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-letter-spacing: 0.36000001430511475px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-line-height: 18px;
+  --bright-ethics-19926659-figma-site-inter-semi-bold-font-style: normal;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-family:
+    "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-weight: 600;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-size: 11px;
+  --world-trio-42914575-figma-site-inter-semi-bold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-inter-semi-bold-line-height: 16.5px;
+  --world-trio-42914575-figma-site-inter-semi-bold-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-bold-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-bold-font-weight: 700;
+  --bright-ethics-19926659-figma-site-inter-bold-font-size: 9px;
+  --bright-ethics-19926659-figma-site-inter-bold-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-inter-bold-line-height: 10.800000190734863px;
+  --bright-ethics-19926659-figma-site-inter-bold-font-style: normal;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-family:
+    "Manrope", Helvetica;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-weight: 800;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-size: 20px;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-letter-spacing: -0.4000000059604645px;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-line-height: 20px;
+  --bright-ethics-19926659-figma-site-manrope-extrabold-font-style: normal;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-family:
+    "Manrope", Helvetica;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-weight: 700;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-size: 15px;
+  --bright-ethics-19926659-figma-site-manrope-bold-letter-spacing: -0.15000000596046448px;
+  --bright-ethics-19926659-figma-site-manrope-bold-line-height: 22.5px;
+  --bright-ethics-19926659-figma-site-manrope-bold-font-style: normal;
+  --world-trio-42914575-figma-site-inter-regular-font-family:
+    "Inter", Helvetica;
+  --world-trio-42914575-figma-site-inter-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-inter-regular-font-size: 12px;
+  --world-trio-42914575-figma-site-inter-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-inter-regular-line-height: 18px;
+  --world-trio-42914575-figma-site-inter-regular-font-style: normal;
+  --world-trio-42914575-figma-site-manrope-bold-font-family:
+    "Manrope", Helvetica;
+  --world-trio-42914575-figma-site-manrope-bold-font-weight: 700;
+  --world-trio-42914575-figma-site-manrope-bold-font-size: 15px;
+  --world-trio-42914575-figma-site-manrope-bold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-manrope-bold-line-height: 22.5px;
+  --world-trio-42914575-figma-site-manrope-bold-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-regular-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-regular-font-weight: 400;
+  --bright-ethics-19926659-figma-site-inter-regular-font-size: 13px;
+  --bright-ethics-19926659-figma-site-inter-regular-letter-spacing: 0px;
+  --bright-ethics-19926659-figma-site-inter-regular-line-height: 20.149999618530273px;
+  --bright-ethics-19926659-figma-site-inter-regular-font-style: normal;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-family:
+    "Inter", Helvetica;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-weight: 400;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-size: 11px;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-letter-spacing: 0.8799999952316284px;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-line-height: 16.5px;
+  --bright-ethics-19926659-figma-site-inter-regular-upper-font-style: normal;
+  --bright-ethics-19926659-figma-site-height-900: 900px;
+  --bright-ethics-19926659-figma-site-color-spring-green-14: rgba(26,
+      46,
+      35,
+      1);
+  --bright-ethics-19926659-figma-site-color-red-55: rgba(229, 57, 53, 1);
+  --bright-ethics-19926659-figma-site-color-spring-green-86-0: rgba(207,
+      233,
+      226,
+      0);
+  --bright-ethics-19926659-figma-site-color-spring-green-86-5: rgba(207,
+      233,
+      226,
+      0.05);
+  --bright-ethics-19926659-figma-site-color-spring-green-86-7: rgba(207,
+      233,
+      226,
+      0.07);
+  --bright-ethics-19926659-figma-site-corner-radius-4: 4px;
+  --bright-ethics-19926659-figma-site-corner-radius-3-5: 3.5px;
+  --bright-ethics-19926659-figma-site-color-spring-green-35-45: rgba(0,
+      177,
+      106,
+      0.45);
+  --bright-ethics-19926659-figma-site-corner-radius-3: 3px;
+  --bright-ethics-19926659-figma-site-corner-radius-116: 116px;
+  --bright-ethics-19926659-figma-site-color-spring-green-35-35: rgba(0,
+      177,
+      106,
+      0.35);
+  --bright-ethics-19926659-figma-site-corner-radius-101: 101px;
+  --bright-ethics-19926659-figma-site-color-spring-green-86-15: rgba(207,
+      233,
+      226,
+      0.15);
+  --bright-ethics-19926659-figma-site-corner-radius-22: 22px;
+  --bright-ethics-19926659-figma-site-color-chartreuse-green-62-12: rgba(184,
+      243,
+      74,
+      0.12);
+  --bright-ethics-19926659-figma-site-color-chartreuse-green-62-30: rgba(184,
+      243,
+      74,
+      0.3);
+  --bright-ethics-19926659-figma-site-width-720: 720px;
+  --bright-ethics-19926659-figma-site-item-spacing-8: 8px;
+  --bright-ethics-19926659-figma-site-item-spacing-6: 6px;
+  --bright-ethics-19926659-figma-site-opacity-100: 100px;
+  --bright-ethics-19926659-figma-site-item-spacing-5: 5px;
+  --bright-ethics-19926659-figma-site-item-spacing-3-33: 3.325000047683716px;
+  --bright-ethics-19926659-figma-site-corner-radius-40: 40px;
+  --bright-ethics-19926659-figma-site-item-spacing-19-3: 19.299999237060547px;
+  --bright-ethics-19926659-figma-site-item-spacing-10: 10px;
+  --bright-ethics-19926659-figma-site-corner-radius-14: 14px;
+  --bright-ethics-19926659-figma-site-color-spring-green-35-18: rgba(0,
+      177,
+      106,
+      0.18);
+  --bright-ethics-19926659-figma-site-font-size-18: 18px;
+  --bright-ethics-19926659-figma-site-height-180: 180px;
+  --bright-ethics-19926659-figma-site-color-spring-green-17-70: rgba(0,
+      85,
+      60,
+      0.7);
+  --bright-ethics-19926659-figma-site-item-spacing-s: 16px;
+  --bright-ethics-19926659-figma-site-font-size-20: 20px;
+  --bright-ethics-19926659-figma-site-width-240: 240px;
+  --bright-ethics-19926659-figma-site-color-spring-green-86-18: rgba(207,
+      233,
+      226,
+      0.18);
+  --bright-ethics-19926659-figma-site-corner-radius-115: 115px;
+  --bright-ethics-19926659-figma-site-color-spring-green-12-95: rgba(0,
+      61,
+      43,
+      0.95);
+  --bright-ethics-19926659-figma-site-color-spring-green-35-22: rgba(0,
+      177,
+      106,
+      0.22);
+  --bright-ethics-19926659-figma-site-height-460: 460px;
+  --bright-ethics-19926659-figma-site-item-spacing-xl: 64px;
+  --bright-ethics-19926659-figma-site-width-1200: 1200px;
+  --world-trio-42914575-figma-site-color-white-solid: rgba(255, 255, 255, 1);
+  --world-trio-42914575-figma-site-color-grey-99: rgba(252, 255, 254, 1);
+  --world-trio-42914575-figma-site-color-grey-94-35: rgba(226, 255, 248, 0.35);
+  --world-trio-42914575-figma-site-color-chartreuse-green-62: rgba(184,
+      243,
+      74,
+      1);
+  --world-trio-42914575-figma-site-color-spring-green-35-15: rgba(0,
+      177,
+      106,
+      0.15);
+  --world-trio-42914575-figma-site-color-spring-green-35-12: rgba(0,
+      177,
+      106,
+      0.12);
+  --world-trio-42914575-figma-site-color-spring-green-35-25: rgba(0,
+      177,
+      106,
+      0.25);
+  --primitives-emerald-300: rgba(13, 255, 158, 1);
+}
+
+:root {
+  --primary-color: rgba(0, 177, 106, 1);
+  --world-trio-42914575-figma-site-manrope-extrabold-font-family:
+    "Manrope", Helvetica;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-weight: 800;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-size: 11px;
+  --world-trio-42914575-figma-site-manrope-extrabold-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-manrope-extrabold-line-height: 16.5px;
+  --world-trio-42914575-figma-site-manrope-extrabold-font-style: normal;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-family:
+    "Segoe UI Emoji", Helvetica;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-size: 22px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-line-height: 33px;
+  --world-trio-42914575-figma-site-segoe-UI-emoji-regular-font-style: normal;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-family:
+    "Segoe UI Symbol", Helvetica;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-weight: 400;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-size: 22px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-letter-spacing: 0px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-line-height: 33px;
+  --world-trio-42914575-figma-site-segoe-UI-symbol-regular-font-style: normal;
+  --world-trio-42914575-figma-site-color-spring-green-12: rgba(0, 61, 43, 1);
+  --world-trio-42914575-figma-site-color-grey-41: rgba(95, 113, 108, 1);
+  --world-trio-42914575-figma-site-color-white-solid: rgba(255, 255, 255, 1);
+  --world-trio-42914575-figma-site-opacity-40: 40px;
+  --world-trio-42914575-figma-site-color-white-0-2: rgba(255, 255, 255, 0);
+  --world-trio-42914575-figma-site-width-480: 480px;
+  --world-trio-42914575-figma-site-item-spacing-15-3: 15.300000190734863px;
+  --world-trio-42914575-figma-site-color-spring-green-35: rgba(0, 177, 106, 1);
+  --world-trio-42914575-figma-site-item-spacing-28: 28px;
+  --world-trio-42914575-figma-site-color-spring-green-86: rgba(207,
+      233,
+      226,
+      1);
+  --world-trio-42914575-figma-site-opacity-80: 80px;
+  --world-trio-42914575-figma-site-width-1200: 1200px;
+}

@@ -1,0 +1,1628 @@
+/* ==========================================================================
+   WebYuga Responsive Master Design System
+   Breakpoints:
+   - Small Desktop: 1024px - 1199px
+   - Tablet: 768px - 1023px
+   - Mobile: 481px - 767px
+   - Small Mobile: 320px - 480px
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Global Layout & Reset Rule Enforcement
+   -------------------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+video,
+svg {
+    max-width: 100%;
+    height: auto;
+}
+
+.section-container,
+.nav-container,
+.testimonials-inner,
+.pricing-inner,
+.faq-container,
+.footer-container {
+    min-width: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Desktop Navbar Rules (Above 768px)
+   -------------------------------------------------------------------------- */
+.mobile-menu-toggle {
+    display: none;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav-link {
+    color: var(--text-heading, #0F172A);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 200ms ease;
+}
+
+.nav-link:hover {
+    color: var(--emerald-primary, #10B981);
+}
+
+/* --------------------------------------------------------------------------
+   Breakpoint: Small Desktop & Tablet (1024px - 1199px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1199px) {
+
+    /* Hero Section */
+    .hero-title {
+        max-width: 900px;
+        font-size: clamp(56px, 7vw, 74px);
+    }
+
+    .hero-container {
+        padding-inline: 24px;
+    }
+
+    .hero-dashboard-wrapper,
+    .mockup-wrapper {
+        width: min(94%, 1100px);
+    }
+
+    .hero-dashboard,
+    .mockup-card {
+        height: 480px;
+    }
+
+    /* Bento Grid / 3 Feature Cards */
+    .workspace-grid,
+    .bento-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+
+    /* WhatsApp Shared Inbox Section */
+    .section-container {
+        grid-template-columns: 1fr;
+        gap: 48px;
+        width: min(100% - 48px, 1200px);
+    }
+
+    .moves-text-col {
+        max-width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+    .bullet-item {
+        justify-content: center;
+    }
+
+    .moves-mockup-col {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* AI Teammate Section */
+    .ai-section__inner {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .ai-section__content {
+        max-width: 680px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .ai-demo {
+        max-width: 650px;
+        margin: 0 auto;
+    }
+
+    /* Lead Routing Section */
+    .lead-routing-section {
+        padding: 64px 32px;
+    }
+
+    .benefit-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Breakpoint: Tablet Layout (768px - 1023px)
+   -------------------------------------------------------------------------- */
+@media (max-width: 1023px) {
+    .navbar {
+        padding-inline: 32px;
+    }
+
+    .navbar .btn-demo {
+        height: 52px;
+        padding-inline: 20px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .hero-section {
+        padding-top: 0;
+    }
+
+    .hero-content {
+        padding-top: 36px;
+    }
+
+    .hero-eyebrow,
+    .ai-badge {
+        font-size: 13px;
+        margin-bottom: 22px;
+    }
+
+    .hero-title {
+        font-size: clamp(56px, 7vw, 74px);
+        line-height: 1.04;
+        max-width: 900px;
+        margin-inline: auto;
+    }
+
+    .hero-description,
+    .hero-subtitle {
+        max-width: 680px;
+        font-size: 18px;
+        margin-top: 22px;
+    }
+
+    .hero-actions,
+    .hero-cta-group {
+        margin-top: 24px;
+    }
+
+    .hero-trust,
+    .social-proof {
+        margin-top: 16px;
+    }
+
+    .hero-dashboard-wrapper,
+    .mockup-wrapper {
+        width: min(94%, 1100px);
+        margin-top: 22px;
+        margin-inline: auto;
+    }
+
+    .hero-dashboard,
+    .mockup-card {
+        height: 480px;
+        background: #FFFFFF;
+    }
+
+    .hero-dashboard-body,
+    .workspace-grid {
+        grid-template-columns: 56px 220px minmax(0, 1.2fr) minmax(0, 1.1fr);
+    }
+
+    /* Integrations Circular Orbit */
+    .integration-orbit {
+        width: 420px;
+        height: 420px;
+    }
+
+    .integration-node {
+        width: 60px;
+        height: 60px;
+    }
+
+    /* Testimonials Grid */
+    .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    /* Pricing Grid */
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+        margin-inline: auto;
+    }
+
+    /* FAQ Container */
+    .faq-container {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .faq-content {
+        max-width: 100%;
+    }
+
+    .faq-list {
+        max-width: 100%;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Breakpoint: Mobile Devices (768px and below)
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+
+    /* Navbar Mobile */
+    .navbar {
+        padding: 0 20px;
+        height: 72px;
+        display: flex;
+        align-items: center;
+    }
+
+    .brand-logo-img {
+        height: 32px;
+        width: auto;
+    }
+
+    .logo-text {
+        font-family: "Poppins", "Inter", sans-serif;
+        font-size: 20px;
+        font-weight: 700;
+    }
+
+    .btn-login {
+        display: none;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 32px;
+        height: 22px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+        padding: 0;
+        z-index: 110;
+    }
+
+    .hamburger-bar {
+        width: 100%;
+        height: 3px;
+        background: var(--text-heading, #0F172A);
+        border-radius: 3px;
+        transition: transform 260ms ease, opacity 260ms ease;
+    }
+
+    .mobile-menu-toggle.is-active .hamburger-bar:nth-child(1) {
+        transform: translateY(9.5px) rotate(45deg);
+    }
+
+    .mobile-menu-toggle.is-active .hamburger-bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    .mobile-menu-toggle.is-active .hamburger-bar:nth-child(3) {
+        transform: translateY(-9.5px) rotate(-45deg);
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(244, 251, 247, 0.98);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+        flex-direction: column;
+        padding: 24px;
+        gap: 18px;
+        align-items: stretch;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        transform: translateY(-12px);
+        opacity: 0;
+        visibility: hidden;
+        transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease, visibility 0s linear 260ms;
+    }
+
+    .nav-menu.is-open {
+        transform: translateY(0);
+        opacity: 1;
+        visibility: visible;
+        transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), opacity 260ms ease, visibility 0s;
+    }
+
+    .nav-menu .nav-actions {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 12px;
+        gap: 12px;
+    }
+
+    .nav-menu .btn {
+        width: 100%;
+    }
+
+    /* Hero Section Mobile Stack */
+    .hero-section {
+        padding: 0 16px;
+        text-align: center;
+    }
+
+    .hero-content {
+        padding-top: 30px;
+    }
+
+    .hero-eyebrow,
+    .ai-badge {
+        max-width: 100%;
+        white-space: normal;
+        font-size: 11px;
+        padding: 9px 12px;
+        margin-bottom: 20px;
+    }
+
+    .hero-title {
+        font-size: clamp(42px, 11vw, 58px);
+        line-height: 1.03;
+        letter-spacing: -0.045em;
+        max-width: 100%;
+        margin-bottom: 0;
+    }
+
+    .hero-description,
+    .hero-subtitle {
+        font-size: 16px;
+        line-height: 1.55;
+        max-width: 520px;
+        margin: 20px auto 0;
+    }
+
+    .hero-actions,
+    .hero-cta-group {
+        flex-direction: column;
+        width: 100%;
+        max-width: 420px;
+        margin: 22px auto 0;
+        gap: 12px;
+    }
+
+    .hero-actions>a,
+    .hero-actions>button,
+    .hero-cta-group>a {
+        width: 100%;
+        min-width: 0;
+        height: 54px;
+        min-height: 54px;
+    }
+
+    .btn-large {
+        width: 100%;
+        min-height: 54px;
+    }
+
+    .hero-trust,
+    .social-proof {
+        flex-wrap: wrap;
+        gap: 10px;
+        font-size: 14px;
+        justify-content: center;
+        margin-top: 16px;
+        margin-bottom: 0;
+    }
+
+    /* Mobile Dashboard Preview Shell */
+    .hero-dashboard-wrapper,
+    .mockup-wrapper {
+        width: 100%;
+        margin-top: 22px;
+    }
+
+    .hero-dashboard,
+    .mockup-card {
+        height: auto;
+        min-height: 0;
+        background: #FFFFFF;
+        border-radius: 18px 18px 0 0;
+    }
+
+    .hero-dashboard-body,
+    .workspace-grid {
+        grid-template-columns: minmax(0, 1fr);
+        height: auto;
+        min-height: auto;
+    }
+
+    .sidebar-col {
+        display: none;
+    }
+
+    .chat-col,
+    .ai-col {
+        width: 100%;
+        min-width: 0;
+        background: #FFFFFF;
+    }
+
+    .pipeline-box {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .pipeline-box::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Feature Bento Cards Mobile */
+    .workspace-grid,
+    .bento-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .dark-card,
+    .light-card {
+        padding: 20px;
+    }
+
+    /* Lead Routing Pipeline Section Mobile */
+    .pipeline-visual {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .lead-sources-col,
+    .pipeline-stages-col {
+        width: 100%;
+        align-items: center;
+    }
+
+    .lead-sources {
+        max-width: 100%;
+    }
+
+    .pipeline-stages {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .stage-connector {
+        display: none;
+    }
+
+    .benefit-cards {
+        grid-template-columns: 1fr;
+    }
+
+    /* Integrations Orbit Mobile Transformation */
+    .integrations-section {
+        padding: 64px 20px 80px;
+    }
+
+    .integration-orbit {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+        gap: 16px;
+        padding: 20px;
+        background: transparent;
+    }
+
+    .integration-orbit::before,
+    .integration-orbit::after,
+    .integration-lines {
+        display: none;
+    }
+
+    .integration-core {
+        grid-column: 1 / -1;
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        margin: 0 auto 20px;
+    }
+
+    .integration-node {
+        position: relative !important;
+        top: auto !important;
+        left: auto !important;
+        margin: 0 auto;
+    }
+
+    /* CTA Section */
+    .request-a-demo {
+        padding: 80px 20px;
+        min-height: auto;
+    }
+
+    .demo-heading {
+        font-size: clamp(38px, 9vw, 52px);
+    }
+
+    .demo-description {
+        font-size: 16px;
+    }
+
+    .demo-form {
+        width: 100%;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Breakpoint: Small Mobile Devices (480px and below)
+   -------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+
+    /* Global Container Padding */
+    .hero-container,
+    .section-container,
+    .ai-section__inner,
+    .lead-routing-section,
+    .testimonials-inner,
+    .pricing-inner,
+    .faq-container,
+    .footer-container {
+        width: min(100% - 32px, 1200px);
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .ai-section__heading {
+        font-size: 36px;
+    }
+
+    .ai-features {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonials-heading,
+    .pricing-heading,
+    .faq-heading {
+        font-size: 36px;
+    }
+
+    .testimonial-featured {
+        padding: 30px;
+        min-height: 360px;
+    }
+
+    .testimonial-featured__quote {
+        font-size: 20px;
+    }
+
+    .pricing-card {
+        padding: 28px 20px;
+    }
+
+    .demo-path-svg {
+        display: none;
+    }
+}
+
+
+
+/* --------------------------------------------------------------------------
+   Touch Devices Optimization
+   -------------------------------------------------------------------------- */
+@media (hover: none) {
+
+    .pricing-card:hover,
+    .testimonial-featured:hover,
+    .testimonial-small:hover,
+    .faq-item:hover,
+    #momentum-card-inbox:hover,
+    #momentum-card-analytics:hover,
+    #momentum-card-followup:hover {
+        transform: none !important;
+    }
+
+    .pricing-grid:has(.pricing-card:hover) .pricing-card:not(:hover) {
+        transform: none;
+        opacity: 1;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced Motion Accessibility (prefers-reduced-motion)
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .footer-glow,
+    .logo-icon::after,
+    #demo-glowing-particle {
+        animation: none !important;
+        opacity: 1 !important;
+    }
+
+    .testimonial-featured::before {
+        transition: none !important;
+    }
+}
+
+/* ========================================================================
+   WhatsApp inbox section — isolated responsive repair
+   Keeps the desktop dashboard composition unchanged. On smaller screens the
+   copy stacks above it and the dashboard becomes a left-aligned scroll canvas.
+   ======================================================================== */
+
+.whatsapp-inbox-section,
+.whatsapp-inbox-section *,
+.whatsapp-inbox-section *::before,
+.whatsapp-inbox-section *::after {
+    box-sizing: border-box;
+}
+
+.whatsapp-inbox-section {
+    overflow: hidden;
+}
+
+.whatsapp-inbox-section .inbox-moves-container {
+    min-width: 0;
+}
+
+.whatsapp-inbox-section .moves-text-col,
+.whatsapp-inbox-section .moves-mockup-col {
+    min-width: 0;
+}
+
+@media (max-width: 1199px) {
+    .whatsapp-inbox-section {
+        padding: 88px 0;
+    }
+
+    .whatsapp-inbox-section .inbox-moves-container {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        width: min(100% - 48px, 1040px) !important;
+        max-width: 1040px !important;
+        margin-inline: auto !important;
+        gap: 48px !important;
+        align-items: start !important;
+    }
+
+    .whatsapp-inbox-section .moves-text-col {
+        order: 1;
+        width: 100% !important;
+        max-width: 720px !important;
+        margin-inline: auto !important;
+        text-align: center !important;
+        align-items: center !important;
+    }
+
+    .whatsapp-inbox-section .moves-features,
+    .whatsapp-inbox-section .bullet-list {
+        width: min(100%, 680px);
+        margin-inline: auto;
+    }
+
+    .whatsapp-inbox-section .bullet-item {
+        justify-content: flex-start !important;
+        text-align: left !important;
+    }
+
+    .whatsapp-inbox-section .moves-mockup-col,
+    .whatsapp-inbox-section .dashboard-wrapper,
+    .whatsapp-inbox-section .dashboard-scroll {
+        order: 2;
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 0 12px !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        overscroll-behavior-inline: contain;
+        scroll-snap-type: x proximity;
+        scrollbar-width: thin;
+        scrollbar-color: #27bf82 rgba(226, 255, 248, 0.18);
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-x;
+    }
+
+    .whatsapp-inbox-section .moves-mockup-col::-webkit-scrollbar,
+    .whatsapp-inbox-section .dashboard-scroll::-webkit-scrollbar {
+        height: 7px;
+    }
+
+    .whatsapp-inbox-section .moves-mockup-col::-webkit-scrollbar-track,
+    .whatsapp-inbox-section .dashboard-scroll::-webkit-scrollbar-track {
+        background: rgba(226, 255, 248, 0.14);
+        border-radius: 999px;
+    }
+
+    .whatsapp-inbox-section .moves-mockup-col::-webkit-scrollbar-thumb,
+    .whatsapp-inbox-section .dashboard-scroll::-webkit-scrollbar-thumb {
+        background: #27bf82;
+        border-radius: 999px;
+    }
+
+    .whatsapp-inbox-section .inbox-spotlight-card,
+    .whatsapp-inbox-section .dashboard-ui {
+        width: 1040px !important;
+        min-width: 1040px !important;
+        max-width: none !important;
+        margin: 0 !important;
+        transform-origin: top left !important;
+        scroll-snap-align: start;
+    }
+}
+
+@media (max-width: 767px) {
+    .whatsapp-inbox-section {
+        padding: 64px 0;
+    }
+
+    .whatsapp-inbox-section .inbox-moves-container {
+        width: calc(100% - 32px) !important;
+        gap: 36px !important;
+    }
+
+    .whatsapp-inbox-section .moves-text-col {
+        max-width: none !important;
+        margin: 0 !important;
+        text-align: left !important;
+        align-items: flex-start !important;
+    }
+
+    .whatsapp-inbox-section .section-eyebrow,
+    .whatsapp-inbox-section .moves-eyebrow,
+    .whatsapp-inbox-section .moves-badge,
+    .whatsapp-inbox-section .inbox-eyebrow,
+    .whatsapp-inbox-section .eyebrow {
+        margin-bottom: 18px !important;
+        font-size: 12px !important;
+        line-height: 1.2 !important;
+    }
+
+    .whatsapp-inbox-section .moves-title,
+    .whatsapp-inbox-section .inbox-title,
+    .whatsapp-inbox-section h2 {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        font-size: clamp(42px, 12vw, 58px) !important;
+        line-height: 0.98 !important;
+        letter-spacing: -0.045em !important;
+        overflow-wrap: normal !important;
+        word-break: normal !important;
+    }
+
+    .whatsapp-inbox-section .moves-description,
+    .whatsapp-inbox-section .moves-subtitle,
+    .whatsapp-inbox-section .inbox-description,
+    .whatsapp-inbox-section .section-description {
+        max-width: 100% !important;
+        margin: 24px 0 0 !important;
+        font-size: 17px !important;
+        line-height: 1.55 !important;
+    }
+
+    .whatsapp-inbox-section .moves-features,
+    .whatsapp-inbox-section .feature-bullets,
+    .whatsapp-inbox-section .inbox-features,
+    .whatsapp-inbox-section .bullet-list {
+        width: 100%;
+        margin-top: 32px !important;
+    }
+
+    .whatsapp-inbox-section .bullet-item {
+        display: grid !important;
+        grid-template-columns: 48px minmax(0, 1fr) !important;
+        column-gap: 16px !important;
+        align-items: start !important;
+    }
+
+    .whatsapp-inbox-section .moves-mockup-col,
+    .whatsapp-inbox-section .dashboard-scroll {
+        border-radius: 20px;
+    }
+}
+
+@media (max-width: 390px) {
+    .whatsapp-inbox-section .inbox-moves-container {
+        width: calc(100% - 24px) !important;
+    }
+
+    .whatsapp-inbox-section .moves-title,
+    .whatsapp-inbox-section .inbox-title,
+    .whatsapp-inbox-section h2 {
+        font-size: clamp(38px, 11.5vw, 48px) !important;
+    }
+}
+
+/* ==========================================================================
+   ISOLATED RESPONSIVE SYSTEM: LEAD ROUTING & INTELLIGENT PIPELINE SECTION
+   Target Parent Selector: .lead-routing-section / #lead-routing
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Tablet Breakpoint: 768px to 1199px
+   -------------------------------------------------------------------------- */
+@media (min-width: 768px) and (max-width: 1199px) {
+    .lead-routing-section {
+        min-height: auto;
+        padding: 64px 32px !important;
+        overflow-x: clip;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .lead-routing-inner {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .lead-routing-header {
+        max-width: 720px;
+        margin-inline: auto;
+        text-align: center;
+    }
+
+    .pipeline-visual {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 36px;
+        margin-top: 44px;
+        margin-bottom: 48px;
+        min-height: auto;
+    }
+
+    .source-hub-flow {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        width: 100%;
+        grid-template-columns: none;
+    }
+
+    .lead-sources-col {
+        width: 100%;
+        align-items: center;
+    }
+
+    .sources-pill {
+        align-self: center;
+    }
+
+    .lead-sources {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        width: 100%;
+    }
+
+    .source-card {
+        min-height: 52px;
+        padding: 0 16px;
+        grid-template-columns: 24px minmax(0, 1fr) auto;
+    }
+
+    .source-connectors {
+        display: none;
+    }
+
+    .pipeline-hub-col {
+        width: 100%;
+        margin-inline: auto;
+    }
+
+    .pipeline-stages-col {
+        width: 100%;
+        align-items: center;
+    }
+
+    .pipeline-stages-label {
+        text-align: center;
+        margin-bottom: 16px;
+    }
+
+    .pipeline-stages {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        width: 100%;
+    }
+
+    .pipeline-stage {
+        width: 100%;
+        min-height: 110px;
+        padding: 16px 14px;
+    }
+
+    .stage-connector {
+        display: none;
+    }
+
+    .pipeline-stage.opp-ready {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: 90px;
+        height: 90px;
+        min-height: 90px;
+    }
+
+    .benefit-cards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+        width: 100%;
+    }
+
+    .benefit-card:last-child {
+        grid-column: 1 / -1;
+    }
+}
+
+/* --------------------------------------------------------------------------
+   Mobile Breakpoint: Max-Width 767px
+   -------------------------------------------------------------------------- */
+@media (max-width: 767px) {
+    .lead-routing-section {
+        width: 100% !important;
+        min-height: auto !important;
+        padding: 72px 16px !important;
+        overflow-x: clip !important;
+        box-sizing: border-box !important;
+    }
+
+    .lead-routing-inner {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-inline: auto;
+        padding: 0 !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Mobile Typography */
+    .lead-routing-header {
+        text-align: center;
+        max-width: 100%;
+        width: 100%;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .lead-routing-eyebrow {
+        font-size: 12px;
+        line-height: 16px;
+        letter-spacing: 1.5px;
+        margin-bottom: 16px;
+        text-align: center;
+    }
+
+    .lead-routing-title {
+        font-size: clamp(36px, 11vw, 48px) !important;
+        line-height: 1.02 !important;
+        letter-spacing: -0.035em !important;
+        max-width: 100% !important;
+        text-align: center !important;
+        overflow-wrap: normal !important;
+        word-break: normal !important;
+        white-space: normal !important;
+        margin: 0 !important;
+    }
+
+    .lead-routing-desc {
+        font-size: 16px !important;
+        line-height: 1.55 !important;
+        max-width: 560px !important;
+        width: 100% !important;
+        text-align: center !important;
+        margin-top: 20px !important;
+        margin-bottom: 0 !important;
+    }
+
+    /* Mobile Workflow Grid & Layout */
+    .pipeline-visual {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        width: 100% !important;
+        gap: 48px !important;
+        margin-top: 48px !important;
+        margin-bottom: 48px !important;
+        min-height: auto !important;
+        align-items: center !important;
+        box-sizing: border-box !important;
+    }
+
+    .source-hub-flow {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        width: 100% !important;
+        gap: 32px !important;
+        align-items: center !important;
+    }
+
+    /* 4. Connected Lead-Source Cards */
+    .lead-sources-col {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .sources-pill {
+        align-self: center !important;
+        margin-bottom: 16px !important;
+    }
+
+    .lead-sources {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px !important;
+        width: 100% !important;
+    }
+
+    .source-card {
+        width: 100% !important;
+        min-height: 56px !important;
+        padding: 0 16px !important;
+        display: grid !important;
+        grid-template-columns: 28px minmax(0, 1fr) auto !important;
+        align-items: center !important;
+        gap: 12px !important;
+        box-sizing: border-box !important;
+        will-change: transform, opacity;
+    }
+
+    .source-name {
+        font-size: 13px !important;
+        font-weight: 600 !important;
+        white-space: normal !important;
+        overflow-wrap: normal !important;
+        word-break: normal !important;
+    }
+
+    .source-count {
+        font-size: 11px !important;
+        font-weight: 600 !important;
+        white-space: nowrap !important;
+    }
+
+    .source-connectors {
+        display: none !important;
+    }
+
+    /* 5. WebYuga Central Hub */
+    .pipeline-hub-col {
+        width: 100% !important;
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    .webyuga-hub {
+        width: 160px !important;
+        height: 160px !important;
+        flex: 0 0 160px !important;
+        margin: 0 auto !important;
+        will-change: transform, opacity;
+    }
+
+    .hub-ring--outer {
+        width: 160px !important;
+        height: 160px !important;
+    }
+
+    .hub-ring--middle {
+        width: 130px !important;
+        height: 130px !important;
+    }
+
+    .hub-content {
+        width: 114px !important;
+        min-height: 114px !important;
+        padding: 10px !important;
+    }
+
+    .hub-logo {
+        width: 32px !important;
+        height: 32px !important;
+        font-size: 15px !important;
+        margin-bottom: 4px !important;
+    }
+
+    .hub-name {
+        font-size: 13px !important;
+    }
+
+    .hub-label {
+        font-size: 8px !important;
+    }
+
+    .hub-stat {
+        font-size: 11px !important;
+        top: calc(100% + 8px) !important;
+        opacity: 0.9 !important;
+    }
+
+    /* 6, 7 & 8. Intelligent Pipeline Stages */
+    .pipeline-stages-col {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+    }
+
+    .pipeline-stages-label {
+        font-size: 12px !important;
+        font-weight: 700 !important;
+        letter-spacing: 1px !important;
+        color: rgba(226, 255, 248, 0.7) !important;
+        margin-bottom: 16px !important;
+        text-align: center !important;
+    }
+
+    .pipeline-stages {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+        gap: 16px !important;
+        align-items: center !important;
+        position: relative !important;
+    }
+
+    /* Vertical Connecting Line on Mobile */
+    .pipeline-stages::before {
+        content: "";
+        position: absolute;
+        top: 24px;
+        bottom: 24px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 2px;
+        background: rgba(226, 255, 248, 0.16);
+        z-index: 1;
+    }
+
+    .pipeline-stage {
+        width: 100% !important;
+        max-width: 100% !important;
+        min-height: 96px !important;
+        padding: 16px 20px !important;
+        border-radius: 12px !important;
+        display: grid !important;
+        grid-template-columns: 44px minmax(0, 1fr) auto !important;
+        align-items: center !important;
+        gap: 16px !important;
+        text-align: left !important;
+        box-sizing: border-box !important;
+        z-index: 2 !important;
+        background: rgba(0, 85, 60, 0.92) !important;
+        border: 1px solid rgba(62, 239, 155, 0.35) !important;
+        will-change: transform, opacity;
+    }
+
+    .stage-icon {
+        width: 44px !important;
+        height: 44px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .stage-title {
+        font-size: 14px !important;
+        font-weight: 600 !important;
+    }
+
+    .stage-desc {
+        font-size: 12px !important;
+        line-height: 1.4 !important;
+        margin-top: 2px !important;
+    }
+
+    .stage-dot {
+        margin-top: 0 !important;
+        width: 8px !important;
+        height: 8px !important;
+    }
+
+    .stage-connector {
+        display: none !important;
+    }
+
+    /* 8. Opportunity Ready Stage */
+    .pipeline-stage.opp-ready {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 72px !important;
+        border-radius: 14px !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        justify-content: center !important;
+        gap: 12px !important;
+        padding: 16px 20px !important;
+        background: #1A704E !important;
+        border: 2px solid #0DFF9E !important;
+        box-shadow: 0 0 20px rgba(13, 255, 158, 0.3) !important;
+        z-index: 2 !important;
+    }
+
+    .opp-icon {
+        margin-bottom: 0 !important;
+    }
+
+    .opp-text {
+        font-size: 14px !important;
+        font-weight: 700 !important;
+        line-height: 1.2 !important;
+        text-align: center !important;
+    }
+
+    /* 9. Benefit Cards Stack */
+    .benefit-cards {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        gap: 12px !important;
+        width: 100% !important;
+        margin-top: 48px !important;
+        box-sizing: border-box !important;
+    }
+
+    .benefit-card {
+        width: 100% !important;
+        padding: 20px 16px !important;
+        border-radius: 16px !important;
+        display: flex !important;
+        align-items: center !important;
+        gap: 16px !important;
+        box-sizing: border-box !important;
+    }
+
+    /* Mobile Vertical Animations */
+    .lead-routing-section .pipeline-visual.is-pipeline-running .source-card[data-source="1"] {
+        animation: animSourceCardMobile 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.30s !important;
+    }
+    .lead-routing-section .pipeline-visual.is-pipeline-running .source-card[data-source="2"] {
+        animation: animSourceCardMobile 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.45s !important;
+    }
+    .lead-routing-section .pipeline-visual.is-pipeline-running .source-card[data-source="3"] {
+        animation: animSourceCardMobile 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.60s !important;
+    }
+    .lead-routing-section .pipeline-visual.is-pipeline-running .source-card[data-source="4"] {
+        animation: animSourceCardMobile 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.75s !important;
+    }
+    .lead-routing-section .pipeline-visual.is-pipeline-running .source-card[data-source="5"] {
+        animation: animSourceCardMobile 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 0.90s !important;
+    }
+    .lead-routing-section .pipeline-visual.is-pipeline-running .source-card[data-source="6"] {
+        animation: animSourceCardMobile 7.6s cubic-bezier(0.22, 1, 0.36, 1) infinite 1.05s !important;
+    }
+
+    .lead-routing-section .pipeline-visual.is-pipeline-running .pipeline-stage[data-stage="1"],
+    .lead-routing-section .pipeline-visual.is-pipeline-running .pipeline-stage[data-stage="2"],
+    .lead-routing-section .pipeline-visual.is-pipeline-running .pipeline-stage[data-stage="3"],
+    .lead-routing-section .pipeline-visual.is-pipeline-running .pipeline-stage[data-stage="4"] {
+        animation-name: animStageMobile !important;
+    }
+}
+
+@keyframes animSourceCardMobile {
+    0% {
+        opacity: 0.68;
+        transform: translateY(0);
+        border-color: rgba(226, 255, 248, 0.38);
+    }
+    5%, 89.5% {
+        opacity: 1;
+        transform: translateY(-2px);
+        border-color: rgba(76, 238, 157, 0.72);
+    }
+    96.1%, 100% {
+        opacity: 0.68;
+        transform: translateY(0);
+        border-color: rgba(226, 255, 248, 0.38);
+    }
+}
+
+@keyframes animStageMobile {
+    0% {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+    36.8%, 89.5% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    96.1%, 100% {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+}
+
+/* Reduced Motion Support for Lead Routing Section */
+@media (prefers-reduced-motion: reduce) {
+    .lead-routing-section .source-card,
+    .lead-routing-section .webyuga-hub,
+    .lead-routing-section .hub-stat,
+    .lead-routing-section .pipeline-stage,
+    .lead-routing-section .stage-connector {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+/* ==========================================================================
+   ISOLATED MOBILE RESPONSIVE SYSTEM: AI TEAMMATE / AUTOMATION SECTION
+   Target Parent Selector: .ai-section / #ai-automation
+   ========================================================================== */
+
+@media (max-width: 767px) {
+    .ai-section {
+        width: 100% !important;
+        min-height: auto !important;
+        padding: 64px 0 !important;
+        box-sizing: border-box !important;
+        overflow-x: clip !important;
+        background: #E2FFF8 !important;
+    }
+
+    .ai-section .ai-section__inner {
+        width: 100% !important;
+        max-width: 100% !important;
+        padding: 0 16px !important;
+        box-sizing: border-box !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 48px !important;
+        grid-template-columns: none !important;
+        min-height: auto !important;
+    }
+
+    /* 1. Dashboard Mockup (First on Mobile) */
+    .ai-section .ai-demo {
+        order: 1 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        aspect-ratio: auto !important;
+        margin: 0 !important;
+        position: relative !important;
+        top: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+        right: auto !important;
+        transform: none !important;
+        border-radius: 20px !important;
+        padding: 20px 16px !important;
+        gap: 14px !important;
+        box-sizing: border-box !important;
+        background: #FFFFFF !important;
+        border: 1px solid rgba(0, 75, 59, 0.16) !important;
+        box-shadow: 0 20px 50px rgba(0, 75, 59, 0.12) !important;
+    }
+
+    /* Internal Dashboard Adjustments for Compact Mobile Fit */
+    .ai-section .ai-demo__header {
+        min-height: 44px !important;
+        margin-bottom: 0 !important;
+    }
+
+    .ai-section .ai-demo__agent-info {
+        gap: 8px !important;
+    }
+
+    .ai-section .ai-demo__avatar {
+        width: 34px !important;
+        height: 34px !important;
+    }
+
+    .ai-section .ai-demo__name {
+        font-size: 14px !important;
+    }
+
+    .ai-section .ai-demo__online-badge {
+        padding: 4px 8px !important;
+        font-size: 11px !important;
+    }
+
+    .ai-section .ai-demo__msg.customer {
+        max-width: 82% !important;
+    }
+
+    .ai-section .ai-demo__msg-group.ai {
+        max-width: 86% !important;
+    }
+
+    .ai-section .ai-demo__bubble.customer-bubble,
+    .ai-section .ai-demo__bubble.ai-bubble {
+        font-size: 12px !important;
+        line-height: 1.45 !important;
+        padding: 10px 12px !important;
+    }
+
+    .ai-section .ai-demo__qual-box {
+        min-height: auto !important;
+        padding: 14px 12px !important;
+        gap: 8px !important;
+        border-radius: 12px !important;
+        margin-top: 6px !important;
+    }
+
+    .ai-section .ai-demo__qual-label {
+        font-size: 11px !important;
+        gap: 4px !important;
+    }
+
+    .ai-section .ai-demo__qual-val {
+        font-size: 11px !important;
+    }
+
+    .ai-section .ai-demo__high-intent-card {
+        width: 68px !important;
+        padding: 8px 4px !important;
+        gap: 4px !important;
+    }
+
+    .ai-section .ai-demo__high-intent-card span {
+        font-size: 10px !important;
+    }
+
+    .ai-section .ai-demo__journey {
+        gap: 10px !important;
+    }
+
+    .ai-section .ai-demo__journey-item {
+        height: 52px !important;
+        padding: 0 12px !important;
+    }
+
+    .ai-section .ai-demo__journey-left {
+        font-size: 12px !important;
+        gap: 8px !important;
+    }
+
+    .ai-section .ai-demo__j-title {
+        font-size: 12px !important;
+    }
+
+    .ai-section .ai-demo__j-sub {
+        font-size: 10px !important;
+    }
+
+    .ai-section .ai-demo__handoff {
+        min-height: 84px !important;
+        padding: 12px 14px !important;
+        margin-top: 2px !important;
+    }
+
+    .ai-section .ai-demo__handoff-name {
+        font-size: 12px !important;
+    }
+
+    .ai-section .ai-demo__handoff-role {
+        font-size: 11px !important;
+    }
+
+    /* 2, 3, 4 & 5. Text Wrapper (Second on Mobile) */
+    .ai-section .ai-section__content {
+        order: 2 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        text-align: left !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+    }
+
+    /* 2. Eyebrow */
+    .ai-section .ai-section__eyebrow {
+        order: 1 !important;
+        font-size: 13px !important;
+        line-height: 18px !important;
+        margin-bottom: 16px !important;
+        color: #00B16A !important;
+        font-weight: 600 !important;
+        text-align: left !important;
+    }
+
+    /* 3. Main Heading */
+    .ai-section .ai-section__heading {
+        order: 2 !important;
+        font-family: 'Manrope', sans-serif !important;
+        font-size: clamp(38px, 11vw, 52px) !important;
+        line-height: 1.02 !important;
+        letter-spacing: -0.04em !important;
+        margin: 0 !important;
+        max-width: 100% !important;
+        white-space: normal !important;
+        overflow: visible !important;
+        text-align: left !important;
+        font-weight: 600 !important;
+        color: #004B3B !important;
+    }
+
+    .ai-section .ai-section__heading .highlight {
+        color: #25BF7D !important;
+    }
+
+    /* 4. Supporting Paragraph */
+    .ai-section .ai-section__description {
+        order: 3 !important;
+        font-family: 'Poppins', sans-serif !important;
+        font-size: 16px !important;
+        line-height: 1.6 !important;
+        margin-top: 24px !important;
+        max-width: 100% !important;
+        color: #6D817C !important;
+        text-align: left !important;
+    }
+
+    /* 5. Four Feature Cards */
+    .ai-section .ai-features {
+        order: 4 !important;
+        margin-top: 32px !important;
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 12px !important;
+        width: 100% !important;
+    }
+
+    .ai-section .ai-feature-card {
+        width: 100% !important;
+        min-height: 120px !important;
+        padding: 20px !important;
+        border-radius: 16px !important;
+        box-sizing: border-box !important;
+        background: #FFFFFF !important;
+        border: 1px solid rgba(0, 75, 59, 0.16) !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+    }
+}
+
+/* Reduced Motion for AI Teammate Section */
+@media (prefers-reduced-motion: reduce) {
+    .ai-section .ai-demo,
+    .ai-section .ai-demo__qual-row,
+    .ai-section .ai-demo__journey-item,
+    .ai-section .ai-demo__handoff {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+
